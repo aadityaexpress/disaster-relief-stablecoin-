@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Relief Fund System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Relief Distribution Portal</h2>
+<button onclick="connectWallet()">Connect Wallet</button>
+<p id="status">Wallet: Not Connected</p>
+
+<h3>Spend Tokens</h3>
+<input id="shop" placeholder="Merchant Address">
+<input id="amt" placeholder="Amount (tokens)">
+<input id="cat" placeholder="Category 1/2/3">
+<button onclick="spendNow()">Spend</button>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers/dist/ethers.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
