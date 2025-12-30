@@ -1,14 +1,1 @@
-# sensitive files
-.env
-
-# node / hardhat stuff
-node_modules/
-cache/
-artifacts/
-
-# OS garbage
-.DS_Store
-Thumbs.db
-
-# log files
-*.log
+node_modules
